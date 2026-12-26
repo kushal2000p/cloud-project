@@ -1,0 +1,121 @@
+{
+  "info": {
+    "_postman_id": "508cac8c-3128-4f6c-81a5-3094ab8077f8",
+    "name": "cloud java project",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "61066191",
+    "_collection_link": "https://go.postman.co/collection/61066191-508cac8c-3128-4f6c-81a5-3094ab8077f8?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/jobs?utm_source=chatgpt.com",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "jobs"
+          ],
+          "query": [
+            {
+              "key": "utm_source",
+              "value": "chatgpt.com"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "by id",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "delete",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/jobs?utm_source=chatgpt.com",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "jobs"
+          ],
+          "query": [
+            {
+              "key": "utm_source",
+              "value": "chatgpt.com"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"company\": \"SAP\",\n  \"jobTitle\": \"Java Backend Developer\",\n  \"status\": \"INTERVIEW\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/jobs/1?utm_source=chatgpt.com",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "jobs",
+            "1"
+          ],
+          "query": [
+            {
+              "key": "utm_source",
+              "value": "chatgpt.com"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ]
+}

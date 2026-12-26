@@ -29,5 +29,23 @@ public class JobApplication {
 
     public String getStatus() {
         return status;
+    }// Default constructor for object deserialization
+    public JobApplication() {
+
+    }
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public void setCompany(String company) {
+        this.company = company;
+    }
+
+    public void setJobTitle(String jobTitle) {
+        this.jobTitle = jobTitle;
+    }
+
+    public void setStatus(String status) {
+        this.status = status;
     }
 }
