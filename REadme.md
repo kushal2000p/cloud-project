@@ -254,3 +254,59 @@ GitHub: https://github.com/kushal2000p
 ## Project Status
 
 Under active development.
+## Day 5 — Advanced REST API Features
+
+### Implemented Features
+- Filter job applications by status.
+- Search by company name with partial and case-insensitive matching.
+- Search by job title.
+- Bulk creation of job applications.
+- Dynamic ascending and descending sorting.
+- Database-level pagination using Spring Data JPA.
+- Combined pagination and sorting.
+- Validation of pagination and sorting parameters.
+
+### API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/jobs` | Retrieve all jobs |
+| GET | `/api/jobs/{id}` | Retrieve a job by ID |
+| POST | `/api/jobs` | Create a job |
+| PUT | `/api/jobs/{id}` | Update a job |
+| DELETE | `/api/jobs/{id}` | Delete a job |
+| GET | `/api/jobs?status=APPLIED` | Filter by status |
+| GET | `/api/jobs/search?company=SAP` | Search by company |
+| GET | `/api/jobs/search/title?jobTitle=Java` | Search by job title |
+| POST | `/api/jobs/bulk` | Create multiple jobs |
+| GET | `/api/jobs/sort` | Retrieve sorted jobs |
+| GET | `/api/jobs/page` | Retrieve paginated and sorted jobs |
+
+### Pagination and Sorting Parameters
+
+| Parameter | Default | Description |
+|---|---|---|
+| `page` | `0` | Zero-based page number |
+| `size` | `5` | Records per page (1–100) |
+| `sortBy` | `id` | Entity field used for sorting |
+| `direction` | `asc` | Ascending or descending order |
+
+Example:
+
+`GET /api/jobs/page?page=0&size=5&sortBy=company&direction=asc`
+
+### Technical Concepts Learned
+
+- Spring Data JPA Derived Query Methods
+- JpaRepository and saveAll()
+- Request Parameters
+- Pageable and PageRequest
+- Page and Sort
+- Input Validation
+- Database-Level Pagination
+- REST API Design
+- API Testing with Postman
+
+### Outcome
+
+JobTrack Cloud now supports advanced data retrieval, searching, filtering, sorting and pagination using Spring Boot, Hibernate and MySQL.
