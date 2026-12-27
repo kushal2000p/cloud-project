@@ -1,0 +1,4 @@
+com/jobtrack_cloud/jobtrack_cloud/model/JobApplication.class
+com/jobtrack_cloud/jobtrack_cloud/Service/JobService.class
+com/jobtrack_cloud/jobtrack_cloud/JobtrackCloudApplication.class
+com/jobtrack_cloud/jobtrack_cloud/JobController/JobController.class

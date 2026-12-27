@@ -10,6 +10,4 @@ public class JobtrackCloudApplication {
 		SpringApplication.run(JobtrackCloudApplication.class, args);
 		System.out.println("yoo");
 	}
-
-
 }
